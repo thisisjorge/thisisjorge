@@ -6,9 +6,9 @@ Developer focused on automation, integrations, and modern web applications. I bu
 
 ## Selected Work
 
-- **[Jev Control Room](https://github.com/thisisjorge/jev-control-room)** — Visual control room demonstrating typed AI evaluations (`Choice` / `Score` / `Boolean`), structured uncertainty gating, and confidence policies using Next.js 16 and Vercel AI SDK.
-- **[Party Games Hub & Jungle Gap](https://github.com/thisisjorge/party-games-hub)** — Zero-backend browser arcade featuring real-time WebRTC peer-to-peer networking (PeerJS), host-authoritative state synchronization, and a deterministic Summoner's Rift spatial model with network-boundary fog-of-war sanitization.
-- **Projeto Titã** — Offline-first workout tracking platform for web and Android *(currently in active development).*
+- **[Projeto Titã](https://github.com/thisisjorge/projeto-tita)** ([Live](https://tita.jorgetavares.dev)) — Local-first workout tracker and PWA with offline IndexedDB storage, routine management, progression analytics, and optional BYOK AI assistance.
+- **[Jev Control Room](https://github.com/thisisjorge/jev-control-room)** ([Live](https://jev-control-room.vercel.app)) — Visual control room demonstrating typed AI evaluations (`Choice` / `Score` / `Boolean`), structured uncertainty gating, and confidence policies using Next.js 16 and Vercel AI SDK.
+- **[Party Games Hub & Jungle Gap](https://github.com/thisisjorge/party-games-hub)** ([Live](https://party-games-hub-jorge.pages.dev)) — Zero-backend browser arcade featuring real-time WebRTC peer-to-peer networking (PeerJS), host-authoritative state synchronization, and a deterministic Summoner's Rift spatial model with network-boundary fog-of-war sanitization.
 
 ---
 
