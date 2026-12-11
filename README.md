@@ -1,27 +1,43 @@
 # Jorge Tavares
 
-Developer focused on automation, integrations, and modern web applications. I build clear interfaces and connected systems that bridge tools, data, and applied AI.
+**Frontend & Full-Stack Developer** — TypeScript · Next.js · React · WebGL / 3D · REST APIs · Aracaju, SE (Brazil)
+
+I build fast, responsive web applications, interactive 3D/WebGL experiences, high-conversion landing pages, and connected full-stack systems in production.
+
+**Quick Links:** [Portfolio Showcase (`jorgetavares.dev/portfolio`)](https://jorgetavares.dev/portfolio) · [L3VEL UP (`l3velup.dev`)](https://l3velup.dev/) · [LinkedIn](https://www.linkedin.com/in/jorgevolitavares/) · [Email](mailto:ejorgeotavares@gmail.com)
 
 ---
 
-## Selected Work
+## Featured Production Projects
 
-- **[Projeto Titã](https://github.com/thisisjorge/projeto-tita)** ([Live](https://tita.jorgetavares.dev)) — Local-first workout tracker and PWA with offline IndexedDB storage, routine management, progression analytics, and optional BYOK AI assistance.
-- **[Jev Control Room](https://github.com/thisisjorge/jev-control-room)** ([Live](https://jev-control-room.vercel.app)) — Visual control room demonstrating typed AI evaluations (`Choice` / `Score` / `Boolean`), structured uncertainty gating, and confidence policies using Next.js 16 and Vercel AI SDK.
-- **[Party Games Hub & Jungle Gap](https://github.com/thisisjorge/party-games-hub)** ([Live](https://party-games-hub-jorge.pages.dev)) — Zero-backend browser arcade featuring real-time WebRTC peer-to-peer networking (PeerJS), host-authoritative state synchronization, and a deterministic Summoner's Rift spatial model with network-boundary fog-of-war sanitization.
+Curated highlights from [**jorgetavares.dev/portfolio**](https://jorgetavares.dev/portfolio) spanning 3D/WebGL, commercial landing pages, and full-stack web apps:
+
+| Project | Category | Stack | Architecture & Impact | Live |
+| :--- | :--- | :--- | :--- | :--- |
+| **L3VEL UP · 3D & WebGL Suite** | 3D & Interactive | Next.js 15, TypeScript, Three.js, WebGL2, GLSL, Tailwind v4 | 12-route WebGL suite with real `.glb` models, 4× MSAA, adaptive GPU tiering, and a real-time mobile FPS Watchdog. | [Live](https://l3vel-up.vercel.app/) |
+| **Grana · Personal Finance** | 3D & Fintech | React 19, TypeScript, GSAP, Framer Motion, Supabase, Pluggy Open Finance, WebAuthn | Personal finance web app with a 60fps eye-tracking SVG mascot, natural-language entry, Open Finance REST sync, and biometric lock. | [Live](https://grana.jorgetavares.dev/) |
+| **Party Games Hub** | 3D & Interactive | JavaScript ES6+, WebRTC P2P (PeerJS), Cloudflare Pages, Playwright | 7 real-time browser multiplayer games with zero dedicated game server, host-authoritative state, and deterministic logic. | [Live](https://party-games-hub-jorge.pages.dev/) · [Code](https://github.com/thisisjorge/party-games-hub) |
+| **PRISMA OS** | Systems & Web Apps | Next.js, NestJS, TypeScript, PostgreSQL, Socket.IO, BullMQ, Vercel AI SDK | Full-stack clinic operations platform unifying AI-assisted omnichannel inbox, scheduling, CRM, and real-time updates. | [Case](https://l3velup.dev/projetos/prisma-os) |
+| **Hidrate SE** | Systems & Web Apps | Next.js 16, TypeScript, Neon PostgreSQL, Drizzle ORM, Leaflet, Zod, PWA | Civic-tech PWA consuming live weather/UV REST APIs with a crowdsourced Leaflet water map and neighborhood outage radar. | [Live](https://hidratese.vercel.app/) |
+| **L3VEL UP · Brand & Product** | Landing Pages | Next.js, TypeScript, Tailwind v4, Framer Motion, Zod, Playwright / Axe-core | Flagship B2B website engineered for conversion, clean motion choreography, and automated WCAG accessibility testing. | [Live](https://l3velup.dev/) |
+| **JW FIT · Online Coaching** | Landing Pages | Next.js 15, TypeScript, Tailwind v4, Framer Motion, jsPDF, JSON-LD | High-conversion fitness showcase featuring 100% client-side PDF anamnesis generation and structured Schema.org SEO. | [Live](https://jwfit.vercel.app/) |
+| **Clínica Lapidar Estética** | Landing Pages | React, TypeScript, Vite, Radix UI, TanStack Query, React Hook Form, Zod, Vitest | Production `.com.br` commercial SPA with accessible Radix primitives, async state management, and validated forms. | [Live](https://clinicalapidarestetica.com.br/) |
+| **Dr. Eryck Guimarães** | Landing Pages | Semantic HTML5, Modern CSS3, Vanilla JS, SEO | Editorial medical landing page crafted with zero framework overhead for near-instant Core Web Vitals on mobile. | [Live](https://dr-eryck-guimaraes.vercel.app/) |
+
+### Open-Source Highlights (Pinned Below)
+
+- **[jorge-tavares-portfolio](https://github.com/thisisjorge/jorge-tavares-portfolio)** — Localized PT/EN portfolio (`/portfolio`) & live n8n automation Labs ([Live](https://jorgetavares.dev/portfolio)).
+- **[party-games-hub](https://github.com/thisisjorge/party-games-hub)** — 7 WebRTC P2P multiplayer browser games ([Live](https://party-games-hub-jorge.pages.dev/)).
+- **[jev-control-room](https://github.com/thisisjorge/jev-control-room)** — Typed AI decision & confidence-policy control room in Next.js 16 + Vercel AI SDK ([Live](https://jev-control-room.vercel.app/)).
+- **[projeto-tita](https://github.com/thisisjorge/projeto-tita)** — Local-first/offline-first workout tracker PWA & Android/iOS via Capacitor ([Live](https://tita.jorgetavares.dev/)).
+- **[justdance](https://github.com/thisisjorge/justdance)** — Real-time multiplayer Just Dance web platform with MediaPipe Pose (WASM), LiveKit WebRTC, and Supabase.
+- **[gta6-3d-stream-package](https://github.com/thisisjorge/gta6-3d-stream-package)** — Interactive 3D stream overlay suite for OBS Studio built with HTML5, CSS3 3D, and Vanilla JS.
 
 ---
 
 ## Core Stack
 
-- **Automation & Integrations:** n8n, Webhooks, REST APIs, System Architecture
-- **Web & Interface:** TypeScript, Next.js, React, CSS
-- **Data & Intelligence:** PostgreSQL, Supabase, Applied AI Workflows, Python
-
----
-
-## Links
-
-- **Portfolio & Open Labs:** [jorgetavares.dev](https://jorgetavares.dev)
-- **LinkedIn:** [linkedin.com/in/jorgevolitavares](https://www.linkedin.com/in/jorgevolitavares/)
-- **Contact:** ejorgeotavares@gmail.com
+- **Frontend & UI:** TypeScript, React 19, Next.js (App Router), HTML5, CSS3, Tailwind CSS v4, Radix UI, TanStack Query, Zod *(modular architecture readily adaptable to Angular)*
+- **3D & Motion:** Three.js, WebGL2, GLSL Shaders, Framer Motion, GSAP, Lenis, SVG Animation
+- **Backend & Integrations:** REST APIs, NestJS, Node.js, PostgreSQL, Supabase, Drizzle ORM, Socket.IO, WebRTC, n8n, Vercel AI SDK
+- **Quality & Deployment:** Git, GitHub, Playwright, Axe-core (WCAG), Vitest, Docker, Vercel, Cloudflare Pages
