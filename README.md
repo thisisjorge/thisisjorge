@@ -1,6 +1,6 @@
 # Jorge Tavares
 
-**Frontend & Full-Stack Developer** — TypeScript · Next.js · React · WebGL / 3D · REST APIs · Aracaju, SE (Brazil)
+**Frontend & Full-Stack Developer** · TypeScript · Next.js · React · WebGL / 3D · REST APIs · Aracaju, SE (Brazil)
 
 I build fast, responsive web applications, interactive 3D/WebGL experiences, high-conversion landing pages, and connected full-stack systems in production.
 
@@ -14,9 +14,12 @@ Curated highlights from [**jorgetavares.dev/portfolio**](https://jorgetavares.de
 
 | Project | Category | Stack | Architecture & Impact | Live |
 | :--- | :--- | :--- | :--- | :--- |
-| **L3VEL UP · 3D & WebGL Suite** | 3D & Interactive | Next.js 15, TypeScript, Three.js, WebGL2, GLSL, Tailwind v4 | 12-route WebGL suite with real `.glb` models, 4× MSAA, adaptive GPU tiering, and a real-time mobile FPS Watchdog. | [Live](https://l3vel-up.vercel.app/) |
-| **Grana · Personal Finance** | 3D & Fintech | React 19, TypeScript, GSAP, Framer Motion, Supabase, Pluggy Open Finance, WebAuthn | Personal finance web app with a 60fps eye-tracking SVG mascot, natural-language entry, Open Finance REST sync, and biometric lock. | [Live](https://grana.jorgetavares.dev/) |
-| **Party Games Hub** | 3D & Interactive | JavaScript ES6+, WebRTC P2P (PeerJS), Cloudflare Pages, Playwright | 7 real-time browser multiplayer games with zero dedicated game server, host-authoritative state, and deterministic logic. | [Live](https://party-games-hub-jorge.pages.dev/) · [Code](https://github.com/thisisjorge/party-games-hub) |
+| **L3VEL UP · 3D & WebGL Suite** | 3D & Interactive | Next.js 15, TypeScript, Three.js, WebGL2, GLSL, Tailwind v4 | Suite of WebGL demos and landing pages with real `.glb` models, 4× MSAA, adaptive GPU tiering, and a real-time mobile FPS Watchdog. | [Live](https://l3vel-up.vercel.app/) |
+| **Grana · Personal Finance** | 3D & Fintech | React 19, TypeScript, GSAP, Framer Motion, Supabase, Pluggy Open Finance, WebAuthn | Personal finance web app with a 60fps eye-tracking SVG mascot, natural-language entry, Open Finance REST sync, a year-in-review story, and biometric lock. | [Live](https://grana.jorgetavares.dev/) |
+| **Party Games Hub** | 3D & Interactive | JavaScript ES6+, WebRTC P2P (PeerJS), Cloudflare Pages, Playwright | 8 real-time browser multiplayer games with zero dedicated game server, host-authoritative state, and deterministic logic. | [Live](https://party-games-hub-jorge.pages.dev/) · [Code](https://github.com/thisisjorge/party-games-hub) |
+| **Visagem** | 3D & Interactive | JavaScript, Three.js, PWA | Auto battler with Brazilian folk legends: solo journey, daily challenge and two players on one device. Works offline. | [Live](https://visagem-jogo.vercel.app/) |
+| **Planta que vira casa** | 3D & Interactive | Three.js, Vite, in-browser image processing | Turns a floor plan image into a furnished 3D house, with walkthrough video and PDF proposal. The plan never leaves the device. | [Live](https://planta-que-vira-casa.vercel.app/) |
+| **Orçafrio** | Systems & Web Apps | Vanilla JavaScript, PWA, client-side PDF | Air-conditioning quotes from everyday Portuguese, with the technician's own prices and cleaning reminders. In testing. | [Live](https://orcafrio-ten.vercel.app/) |
 | **PRISMA OS** | Systems & Web Apps | Next.js, NestJS, TypeScript, PostgreSQL, Socket.IO, BullMQ, Vercel AI SDK | Full-stack clinic operations platform unifying AI-assisted omnichannel inbox, scheduling, CRM, and real-time updates. | [Case](https://l3velup.dev/projetos/prisma-os) |
 | **Hidrate SE** | Systems & Web Apps | Next.js 16, TypeScript, Neon PostgreSQL, Drizzle ORM, Leaflet, Zod, PWA | Civic-tech PWA consuming live weather/UV REST APIs with a crowdsourced Leaflet water map and neighborhood outage radar. | [Live](https://hidratese.vercel.app/) |
 | **L3VEL UP · Brand & Product** | Landing Pages | Next.js, TypeScript, Tailwind v4, Framer Motion, Zod, Playwright / Axe-core | Flagship B2B website engineered for conversion, clean motion choreography, and automated WCAG accessibility testing. | [Live](https://l3velup.dev/) |
@@ -26,12 +29,11 @@ Curated highlights from [**jorgetavares.dev/portfolio**](https://jorgetavares.de
 
 ### Open-Source Highlights (Pinned Below)
 
-- **[jorge-tavares-portfolio](https://github.com/thisisjorge/jorge-tavares-portfolio)** — Localized PT/EN portfolio (`/portfolio`) & live n8n automation Labs ([Live](https://jorgetavares.dev/portfolio)).
-- **[party-games-hub](https://github.com/thisisjorge/party-games-hub)** — 7 WebRTC P2P multiplayer browser games ([Live](https://party-games-hub-jorge.pages.dev/)).
-- **[jev-control-room](https://github.com/thisisjorge/jev-control-room)** — Typed AI decision & confidence-policy control room in Next.js 16 + Vercel AI SDK ([Live](https://jev-control-room.vercel.app/)).
-- **[projeto-tita](https://github.com/thisisjorge/projeto-tita)** — Local-first/offline-first workout tracker PWA & Android/iOS via Capacitor ([Live](https://tita.jorgetavares.dev/)).
-- **[justdance](https://github.com/thisisjorge/justdance)** — Real-time multiplayer Just Dance web platform with MediaPipe Pose (WASM), LiveKit WebRTC, and Supabase.
-- **[gta6-3d-stream-package](https://github.com/thisisjorge/gta6-3d-stream-package)** — Interactive 3D stream overlay suite for OBS Studio built with HTML5, CSS3 3D, and Vanilla JS.
+- **[party-games-hub](https://github.com/thisisjorge/party-games-hub)**: 8 WebRTC P2P multiplayer browser games ([Live](https://party-games-hub-jorge.pages.dev/)).
+- **[jev-control-room](https://github.com/thisisjorge/jev-control-room)**: Typed AI decision & confidence-policy control room in Next.js 16 + Vercel AI SDK ([Live](https://jev-control-room.vercel.app/)).
+- **[projeto-tita](https://github.com/thisisjorge/projeto-tita)**: Local-first/offline-first workout tracker PWA & Android/iOS via Capacitor ([Live](https://tita.jorgetavares.dev/)).
+- **[justdance](https://github.com/thisisjorge/justdance)**: Real-time multiplayer Just Dance web platform with MediaPipe Pose (WASM), LiveKit WebRTC, Supabase, and a local party mode with brackets and phone voting.
+- **[gta6-3d-stream-package](https://github.com/thisisjorge/gta6-3d-stream-package)**: Interactive 3D stream overlay suite for OBS Studio built with HTML5, CSS3 3D, and Vanilla JS.
 
 ---
 
