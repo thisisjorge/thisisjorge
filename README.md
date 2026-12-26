@@ -15,7 +15,8 @@ Curated highlights from [**jorgetavares.dev/portfolio**](https://jorgetavares.de
 | Project | Category | Stack | Architecture & Impact | Live |
 | :--- | :--- | :--- | :--- | :--- |
 | **L3VEL UP · 3D & WebGL Suite** | 3D & Interactive | Next.js 15, TypeScript, Three.js, WebGL2, GLSL, Tailwind v4 | Suite of WebGL demos and landing pages with real `.glb` models, 4× MSAA, adaptive GPU tiering, and a real-time mobile FPS Watchdog. | [Live](https://l3vel-up.vercel.app/) |
-| **Grana · Personal Finance** | 3D & Fintech | React 19, TypeScript, GSAP, Framer Motion, Supabase, Pluggy Open Finance, WebAuthn | Personal finance web app with a 60fps eye-tracking SVG mascot, natural-language entry, Open Finance REST sync, a year-in-review story, and biometric lock. | [Live](https://grana.jorgetavares.dev/) |
+| **Kon · Personal Finance** | Fintech | React, TypeScript, Supabase, WebAuthn, PWA | Personal finance web app: natural-language entry, installment simulation, subscription detection, daily net worth across accounts, cards and investments, a year-in-review story and biometric lock. | [Live](https://grana.jorgetavares.dev/) |
+| **Projeto Titã** | 3D & Interactive | React, TypeScript, Three.js, IndexedDB, Cloudflare Pages + D1, Capacitor | Workout tracker with 739 exercises, nearly all in rotatable 3D with the working muscle and common mistakes. Works offline; an optional account syncs devices and tracks consistency. | [Live](https://tita.jorgetavares.dev/) · [Code](https://github.com/thisisjorge/projeto-tita) |
 | **Party Games Hub** | 3D & Interactive | JavaScript ES6+, WebRTC P2P (PeerJS), Cloudflare Pages, Playwright | 8 real-time browser multiplayer games with zero dedicated game server, host-authoritative state, and deterministic logic. | [Live](https://party-games-hub-jorge.pages.dev/) · [Code](https://github.com/thisisjorge/party-games-hub) |
 | **Visagem** | 3D & Interactive | JavaScript, Three.js, PWA | Auto battler with Brazilian folk legends: solo journey, daily challenge and two players on one device. Works offline. | [Live](https://visagem-jogo.vercel.app/) |
 | **Planta que vira casa** | 3D & Interactive | Three.js, Vite, in-browser image processing | Turns a floor plan image into a furnished 3D house, with walkthrough video and PDF proposal. The plan never leaves the device. | [Live](https://planta-que-vira-casa.vercel.app/) |
@@ -31,7 +32,7 @@ Curated highlights from [**jorgetavares.dev/portfolio**](https://jorgetavares.de
 
 - **[party-games-hub](https://github.com/thisisjorge/party-games-hub)**: 8 WebRTC P2P multiplayer browser games ([Live](https://party-games-hub-jorge.pages.dev/)).
 - **[jev-control-room](https://github.com/thisisjorge/jev-control-room)**: Typed AI decision & confidence-policy control room in Next.js 16 + Vercel AI SDK ([Live](https://jev-control-room.vercel.app/)).
-- **[projeto-tita](https://github.com/thisisjorge/projeto-tita)**: Local-first/offline-first workout tracker PWA & Android/iOS via Capacitor ([Live](https://tita.jorgetavares.dev/)).
+- **[projeto-tita](https://github.com/thisisjorge/projeto-tita)**: Offline-first workout tracker with 3D exercises and optional account sync, as a PWA and an Android app ([Live](https://tita.jorgetavares.dev/)).
 - **[justdance](https://github.com/thisisjorge/justdance)**: Real-time multiplayer Just Dance web platform with MediaPipe Pose (WASM), LiveKit WebRTC, Supabase, and a local party mode with brackets and phone voting.
 - **[gta6-3d-stream-package](https://github.com/thisisjorge/gta6-3d-stream-package)**: Interactive 3D stream overlay suite for OBS Studio built with HTML5, CSS3 3D, and Vanilla JS.
 
